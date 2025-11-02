@@ -1,0 +1,63 @@
+{
+  "name": "a.riham/live-lang-editor-pro",
+  "description": "Powerful Laravel live translation editor with real-time editing, Vue UI, audit logging, file export, multi-locale support, tenant language handling, and JSON/PHP language file management.",
+  "keywords": [
+    "laravel",
+    "language editor",
+    "translation editor",
+    "i18n",
+    "l10n",
+    "Laravel multilingual",
+    "Laravel translation tool",
+    "live language editor",
+    "multilingual laravel",
+    "laravel i18n",
+    "laravel localization",
+    "vue language panel",
+    "laravel language manager",
+    "translation manager",
+    "php translation editor",
+    "internationalization",
+    "localization",
+    "multi-lingual",
+    "saas translation editor",
+    "admin panel translation"
+  ],
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "A.Riham",
+      "email": "ahamedriham@gmail.com",
+      "homepage": "https://github.com/ahamedriham/live-lang-editor-pro",
+      "role": "Developer"
+    }
+  ],
+  "homepage": "https://github.com/ahamedriham/live-lang-editor-pro",
+  "support": {
+    "email": "ahamedriham@gmail.com",
+    "issues": "https://github.com/ahamedriham/live-lang-editor-pro/issues",
+    "source": "https://github.com/ahamedriham/live-lang-editor-pro"
+  },
+  "autoload": {
+    "psr-4": {
+      "ARiham\\LangEditor\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "ARiham\\LangEditor\\LiveLangEditorServiceProvider"
+      ]
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "illuminate/support": "^10.0",
+    "illuminate/filesystem": "^10.0",
+    "illuminate/validation": "^10.0",
+    "illuminate/http": "^10.0"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
